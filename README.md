@@ -9,6 +9,29 @@ A general browser-agent skill (`/browser_use`) plus vertical career automations:
 | `/browser_use <task>` | Ready. Any browsing task with Playwright CLI, low tab/memory/token use |
 | Referral automation (`skills/referral_reply_automation/`) | Skeleton only, coming in upcoming commits |
 
+## Project structure
+```
+.
+├── README.md
+├── repo_brain.md                 layout and policy, read first
+├── requirements.txt
+├── .gitignore                    keeps config, resumes, run data and browser state private
+├── .claude/commands/
+│   ├── apply-ats-customize-job.md    /apply-ats-customize-job
+│   └── browser_use.md                /browser_use
+├── skills/
+│   ├── playwright_browser_use.md     parent browser skill (Playwright CLI)
+│   ├── job_apply_automation/         skill_brain.md is the index
+│   │   ├── job_search_prompt.md, job_form_filler_prompt.md
+│   │   ├── job_login.md, resume_refactor_prompt.md
+│   │   ├── resume_base_latex/        empty *.example.tex templates (real resumes private)
+│   │   └── resume_pdfs/              output, private
+│   └── referral_reply_automation/    skeleton, coming soon
+├── config/                       *.example.* templates (real *.local.*, .env private)
+├── tools/                        Python helpers; browser_js/ holds run-code snippets
+└── progress/                     CSV and YAML run state, private (only .gitkeep committed)
+```
+
 ## Steps after cloning
 1. **Requirements:** Claude Code, Python 3, Node, `pdflatex` (TeX Live / MacTeX), Google Chrome.
 2. **Install:**
