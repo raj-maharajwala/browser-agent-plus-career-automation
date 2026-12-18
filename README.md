@@ -50,6 +50,18 @@ A general browser-agent skill (`/browser_use`) plus vertical career automations:
 5. **Browser profile:** open Chrome with a dedicated profile, sign in to LinkedIn, Gmail (both apply emails), and the Simplify extension. Point `browser.profile_dir` at it.
 6. **Run:** open the repo in Claude Code, then `/apply-ats-customize-job` (Google Doc to LinkedIn by default) or `/browser_use <task>`.
 
+## Job sources and which email is used
+Set both emails in `config/profile.local.yaml` under `contact`: `email_mass_apply` and `email_referral`. They are different on purpose, so referral applications stay separate from mass applying. Both accounts use the same standard password (kept in `credentials.local.yaml`), and both Gmail accounts must be signed in to the automation Chrome profile (for verification links and codes).
+
+| You run | Source | Email used |
+|---|---|---|
+| `/apply-ats-customize-job` (default) | **Google Doc**: a doc you keep that holds links to your custom-filtered LinkedIn searches (one link per role keyword and filter set). Put its URL in `links.job_doc` of `profile.local.yaml`, or paste the URL after the command. Claude opens each link, screens the results, and applies | `email_mass_apply` |
+| `/apply-ats-customize-job apify` | Apify job scraper (spends your Apify credits, needs `APIFY_TOKEN` in `config/.env`) | `email_mass_apply` |
+| `/apply-ats-customize-job jobs.csv` | A CSV of jobs, then Apify when it runs out | `email_mass_apply` |
+| `/apply-ats-customize-job <link> <link> ... referral` | **Referral links**: direct job links for roles where someone referred you. Applies only to those links, answers "Were you referred?" with Yes and the referrer name you give | `email_referral` |
+
+Tips for the Google Doc: use a doc your Chrome profile can open without an SSO prompt, make each LinkedIn link a normal hyperlink (the agent clicks the link text and follows the preview popup), and set location filters in the LinkedIn search itself. For referral runs, include the referrer's name in your message so the form can be filled correctly.
+
 ## Privacy and safety
 - Personal data lives only in `config/*.local.*`, `config/.env`, real `.tex` resumes, `progress/`, `resume_pdfs/` and browser state, all git-ignored.
 - Before pushing: `git ls-files | grep -Ei 'local|\.env$|\.csv$|\.pdf$'` should list nothing.
