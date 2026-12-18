@@ -1,0 +1,1 @@
+# Referral search prompt (stub)

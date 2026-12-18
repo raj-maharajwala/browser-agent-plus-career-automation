@@ -1,0 +1,48 @@
+# --- secrets and personal config (only *.example.* is committed) ---
+.env
+.env.*
+config/.env
+config/*.local.*
+**/credentials*.local*
+*.pem
+*.key
+skills/job_apply_automation/system_prompt.md
+
+# --- environments and caches ---
+.venv*/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+
+# --- browser state and scratch ---
+.playwright-mcp/
+.playwright-cli/
+.playwright-profile/
+.snap_tmp/
+.runs/
+**/.runs/
+
+# --- run data and personal output ---
+progress/**/*
+!progress/**/
+!progress/**/.gitkeep
+*.csv
+jobs_raw.json
+skills/**/tailoring_log.md
+skills/**/resume_pdfs/*
+!skills/**/resume_pdfs/.gitkeep
+
+# --- real resumes (only sanitized *.example.tex is committed) ---
+skills/**/resume_base_latex/*.tex
+!skills/**/resume_base_latex/*.example.tex
+*.pdf
+*.aux
+*.log
+*.out
+
+# --- local only ---
+.claude/settings.local.json
+archive/
+temp .claude/

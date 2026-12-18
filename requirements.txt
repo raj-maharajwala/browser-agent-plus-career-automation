@@ -1,0 +1,4 @@
+apify-client==3.2.1
+pandas
+pyyaml
+python-dotenv

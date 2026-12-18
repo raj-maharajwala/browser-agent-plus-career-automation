@@ -1,0 +1,1 @@
+async page => page.evaluate(()=>[...document.querySelectorAll('input:not([type=hidden]),select,textarea')].filter(e=>e.offsetParent||e.type==='file').map(e=>{const l=document.querySelector('label[for="'+e.id+'"]');return (e.id||e.name)+'|'+e.tagName+'|'+e.type+'|'+(e.value||'').slice(0,30)+'|'+(l?l.innerText.slice(0,110).replace(/\n+/g,' '):'')}))

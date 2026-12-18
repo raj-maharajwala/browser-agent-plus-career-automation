@@ -1,0 +1,90 @@
+identity:
+  first_name: <first_name>
+  middle_name: <middle_name>
+  last_name: <last_name>
+  preferred_name: <preferred_name>
+  married: <married>
+contact:
+  # Applicant email depends on the run: referral links -> email_referral, Google Doc / mass applying -> email_mass_apply
+  email: <email_mass_apply>
+  email_mass_apply: <email>
+  email_referral: <email>
+  password_note: Same standard password for both emails (default credential).
+  phone: <phone>
+  sms_opt_in: <sms_opt_in>
+  phone_country_code: <phone_country_code>
+location:
+  country: <country>
+  city: <city>
+  state: <state>
+  postal_code: <postal_code>
+  address_line_1: <address_line_1>
+  willing_to_relocate: <willing_to_relocate>
+  willing_to_work_onsite: <willing_to_work_onsite>
+  willing_and_able_to_work_onsite_five_days_per_week: <willing_and_able_to_work_onsite_five_days_per_week>
+  note: <note>
+  area: <area>
+  address: <address>
+  street_note: <street_note>
+immigration:
+  citizenship: <citizenship>
+  current_status: <current_status>
+  authorized_to_work_in_india: <authorized_to_work_in_india>
+  require_sponsorship_for_india: <require_sponsorship_for_india>
+  authorized_to_work_in_us: <authorized_to_work_in_us>
+  notes: <notes>
+government:
+  is_affiliated_with_government: <is_affiliated_with_government>
+  is_politically_exposed_person: <is_politically_exposed_person>
+  notes: <notes>
+  has_worked_for_current_company_before: <has_worked_for_current_company_before>
+  has_conflicts_with_restricted_entities: <has_conflicts_with_restricted_entities>
+demographics:
+  gender: <gender>
+  hispanic_or_latino: <hispanic_or_latino>
+  ethnicity: <ethnicity>
+  veteran_status: <veteran_status>
+  disability_status: <disability_status>
+  notes: <notes>
+  lgbtq: <lgbtq>
+education:
+- school: <school>
+  degree: <degree>
+  field_of_study: <field_of_study>
+  gpa: <gpa>
+  from_month: <from_month>
+  from_year: <from_year>
+  to_month: <to_month>
+  to_year: <to_year>
+experience:
+- job_title: <job_title>
+  company: <company>
+  location: <location>
+  currently_work_here: <currently_work_here>
+  from_month: <from_month>
+  from_year: <from_year>
+  to_month: <to_month>
+  to_year: <to_year>
+qa:
+- q: <q>
+  a: <a>
+facts:
+- <facts>
+salary:
+  expected_ctc_inr: <expected_ctc_inr>
+  current_ctc_inr: <current_ctc_inr>
+  notice_period: <notice_period>
+  years_experience: <years_experience>
+  expected_ctc_single_number: <expected_ctc_single_number>
+links:
+  note: <where each link goes>
+  linkedin_url: <linkedin_url>
+  websites:
+  - <github_url>
+  - <learnings_doc_url>
+  languages: <languages>
+  job_doc: <job_doc>
+browser:
+  profile_dir: <profile_dir>
+  profile_directory: <profile_directory>
+  gmail_accounts_note: <gmail_accounts_note>
